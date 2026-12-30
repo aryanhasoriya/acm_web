@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events — ACM-SBJITMR</title>
+  <meta name="description" content="Events and workshops organized by ACM Student Chapter at S.B. Jain Institute of Technology, Management and Research, Nagpur">
+  <link rel="icon" href="img/ACM_LOGO.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <img src="img/ACM_LOGO.png" alt="ACM Logo" class="loader__logo">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+  </div>
+
+  <nav class="site-nav" id="siteNav">
+    <a href="index.html" class="site-nav__logo">
+      <img src="img/ACM_LOGO.png" alt="ACM SBJITMR Logo">
+      <span>ACM-SBJITMR</span>
+    </a>
+    <ul class="site-nav__links" id="navLinks">
+      <li><a href="index.html" class="site-nav__link">Home</a></li>
+      <li><a href="index.html#about" class="site-nav__link">About</a></li>
+      <li><a href="event.html" class="site-nav__link site-nav__link--active">Events</a></li>
+      <li><a href="index.html#team" class="site-nav__link">Team</a></li>
+      <li><a href="forum.html" class="site-nav__link">Forum</a></li>
+      <li><a href="achievement.html" class="site-nav__link">Achievement</a></li>
+      <li><a href="mailto:emergiconacm@sbjit.edu.in" class="site-nav__link">Contact</a></li>
+    </ul>
+    <button class="site-nav__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg" style="background-image: url('img/campus_panorama.jpg')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Faculty Development Program</span>
+          <h1 class="hero__title">Computer Science and Engineering</h1>
+          <p class="hero__subtitle">Online FDP organized by the Department of Computer Science and Engineering — 11th March to 16th March 2024</p>
+          <div class="hero__actions">
+            <a href="https://forms.gle/ZW5b7rM6cCV2FxWx9" target="_blank" class="btn btn--primary">Register Now — ₹200</a>
+            <a href="#details" class="btn btn--secondary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about-dept">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Our Department</span>
+          <h2 class="section__title">Computer Science and Engineering</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="container--narrow reveal" style="margin: 0 auto;">
+          <img src="img/sbj-removebg-preview-1.png" alt="S.B. Jain Institute Logo" class="about-logo">
+          <p class="section__text section__text--center">The Department of Computer Science and Engineering offers an undergraduate program with an intake of 120 in Data Science. Guided by experienced faculty and modern infrastructure, the department blends strong theoretical foundations with hands-on projects, industry collaboration, and innovation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Program Details</span>
+          <h2 class="section__title">FDP Content & Registration</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="event-grid reveal-group">
+          <div class="event-card reveal">
+            <h3 class="event-card__title">Topics Covered</h3>
+            <ul class="event-card__list">
+              <li>Applications of Artificial Intelligence</li>
+              <li>Supervised & Unsupervised Learning</li>
+              <li>Detailed study of CNN and RNN</li>
+              <li>Data Analytics & Data Visualization</li>
+              <li>Natural Language Processing</li>
+              <li>Transformer models: the future of natural language processing</li>
+              <li>Application of AI in Healthcare & Finance</li>
+            </ul>
+            <div style="margin-top: 24px;">
+              <a href="https://forms.gle/ZW5b7rM6cCV2FxWx9" target="_blank" class="btn btn--primary">Register Now</a>
+            </div>
+          </div>
+          <div class="event-card reveal" style="text-align: center;">
+            <h3 class="event-card__title" style="text-align: center;">Payment Details</h3>
+            <p class="event-card__info">Payment has to be done online using the QR Code below or UPI ID.</p>
+            <img src="img/QR.jpg" alt="Payment QR Code" class="event-card__qr">
+            <p class="event-card__info" style="margin-top: 16px;"><strong>UPI ID:</strong> vchauhan1406@oksbi</p>
+            <p class="event-card__info" style="margin-top: 8px;"><strong>Fee:</strong> ₹200</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="icpc-events">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Competitive Programming Series</span>
+          <h2 class="section__title">ACM-ICPC Mock Tests &amp; Final Contest</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="event-grid reveal-group">
+          <div class="event-card event-card--series reveal">
+            <div class="event-card__meta">
+              <span class="event-card__badge">Round 1 • Mock Test</span>
+              <span class="event-card__icon" aria-hidden="true"><i class="ri-code-box-line"></i></span>
+            </div>
+            <h3 class="event-card__title">Mock Test 1</h3>
+            <p class="event-card__summary">Hosted by ACM-SBJITMR on the CodeTantra platform to introduce students to competition-style problems and prepare them for the final ACM-ICPC contest.</p>
+            <ul class="event-card__list">
+              <li>Conducted on the CodeTantra platform</li>
+              <li>Problems modeled on competitive programming contests</li>
+              <li>Built familiarity with timed test and submission workflows</li>
+            </ul>
+          </div>
+
+          <div class="event-card event-card--series reveal">
+            <div class="event-card__meta">
+              <span class="event-card__badge">Round 2 • Mock Test</span>
+              <span class="event-card__icon" aria-hidden="true"><i class="ri-braces-line"></i></span>
+            </div>
+            <h3 class="event-card__title">Mock Test 2</h3>
+            <p class="event-card__summary">The second preparatory round hosted by us on CodeTantra with contest-oriented problems designed to sharpen problem-solving speed and accuracy.</p>
+            <ul class="event-card__list">
+              <li>Conducted on the CodeTantra platform</li>
+              <li>Data structures and algorithmic problem practice</li>
+              <li>Improved debugging, edge-case handling, and pacing</li>
+            </ul>
+          </div>
+
+          <div class="event-card event-card--series reveal">
+            <div class="event-card__meta">
+              <span class="event-card__badge">Round 3 • Mock Test</span>
+              <span class="event-card__icon" aria-hidden="true"><i class="ri-terminal-box-line"></i></span>
+            </div>
+            <h3 class="event-card__title">Mock Test 3</h3>
+            <p class="event-card__summary">The final preparatory mock test hosted by ACM-SBJITMR on CodeTantra, featuring competition-level problems to make students contest-ready.</p>
+            <ul class="event-card__list">
+              <li>Conducted on the CodeTantra platform</li>
+              <li>Competition-level problems familiar to the final contest</li>
+              <li>Final readiness practice ahead of ACM-ICPC</li>
+            </ul>
+          </div>
+
+          <div class="event-card event-card--series event-card--featured reveal">
+            <div class="event-card__meta">
+              <span class="event-card__badge event-card__badge--featured">Final Contest • Participation</span>
+              <span class="event-card__icon event-card__icon--featured" aria-hidden="true"><i class="ri-trophy-line"></i></span>
+            </div>
+            <h3 class="event-card__title">Final ACM-ICPC Contest</h3>
+            <p class="event-card__summary">After preparing through our three CodeTantra mock tests, students appeared for the final ACM-ICPC contest to compete with the problem-solving skills they built.</p>
+            <ul class="event-card__list">
+              <li>Students appeared following 3 preparatory mock rounds</li>
+              <li>Applied algorithmic and competitive coding skills</li>
+              <li>External contest (not hosted by SBJITMR)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div>
+        <h4 class="site-footer__title">Location</h4>
+        <p class="site-footer__text">S.B. Jain Institute of Technology, Management and Research,<br>Yerla Village, Kalmeshwar Road, Nagpur — 441501<br>Maharashtra, India</p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Contact for Details</h4>
+        <p class="site-footer__text">
+          Prof. Dipak Wajgi — 70306 00096<br>
+          Prof. Ravi Asati — 93703 30921<br>
+          Prof. Ashish Golghate — 95952 47695<br>
+          Prof. Yogesh Narekar — 99237 80094
+        </p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Designed & Developed by</h4>
+        <p class="site-footer__text">Team ACM-SBJITMR</p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      &copy; 2024 ACM Student Chapter — SBJITMR. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const loader = document.getElementById('loader');
+      if (!loader) return;
+      const minDisplay = 1200;
+      const start = Date.now();
+      function hideLoader() {
+        const elapsed = Date.now() - start;
+        const remaining = Math.max(0, minDisplay - elapsed);
+        setTimeout(function() {
+          loader.classList.add('loader--hidden');
+          setTimeout(function() { loader.remove(); }, 500);
+        }, remaining);
+      }
+      if (document.readyState === 'complete') hideLoader();
+      else window.addEventListener('load', hideLoader);
+    })();
+
+    (function() {
+      const nav = document.getElementById('siteNav');
+      window.addEventListener('scroll', function() {
+        nav.classList.toggle('site-nav--scrolled', window.scrollY > 60);
+      });
+    })();
+
+    (function() {
+      const toggle = document.getElementById('navToggle');
+      const links = document.getElementById('navLinks');
+      toggle.addEventListener('click', function() {
+        links.classList.toggle('site-nav__links--open');
+        toggle.classList.toggle('site-nav__toggle--open');
+      });
+      links.querySelectorAll('a').forEach(function(a) {
+        a.addEventListener('click', function() {
+          links.classList.remove('site-nav__links--open');
+          toggle.classList.remove('site-nav__toggle--open');
+        });
+      });
+    })();
+
+    (function() {
+      var reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(function(el) { el.classList.add('reveal--visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal--visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(function(el) { observer.observe(el); });
+    })();
+
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

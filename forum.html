@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACM-SBJITMR - Student Forum</title>
+  <meta name="description" content="Share ideas, innovations, discussions, announcements and technical insights with the ACM Student Community.">
+  <link rel="icon" href="img/ACM_LOGO.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 1. Loading Overlay -->
+  <div class="loader" id="loader">
+    <img src="img/ACM_LOGO.png" alt="ACM Logo" class="loader__logo">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+  </div>
+
+  <!-- 2. Navigation -->
+  <nav class="site-nav" id="siteNav">
+    <a href="index.html" class="site-nav__logo">
+      <img src="img/ACM_LOGO.png" alt="ACM SBJITMR Logo">
+      <span>ACM-SBJITMR</span>
+    </a>
+    <ul class="site-nav__links" id="navLinks">
+      <li><a href="index.html" class="site-nav__link">Home</a></li>
+      <li><a href="index.html#about" class="site-nav__link">About</a></li>
+      <li><a href="event.html" class="site-nav__link">Events</a></li>
+      <li><a href="index.html#team" class="site-nav__link">Team</a></li>
+      <li><a href="forum.html" class="site-nav__link site-nav__link--active">Forum</a></li>
+      <li><a href="achievement.html" class="site-nav__link">Achievement</a></li>
+      <li><a href="mailto:emergiconacm@sbjit.edu.in" class="site-nav__link">Contact</a></li>
+    </ul>
+    <button class="site-nav__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- 3. Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" style="background-image: url('img/campus_panorama.jpg')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">ACM Community</span>
+          <h1 class="hero__title"> Forum Committee</h1>
+          <p class="hero__subtitle">Share ideas, innovations, discussions, announcements and technical insights with the ACM Student Community.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forum Section -->
+    <section class="section section--alt" id="discussions">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Community Discussions</span>
+          <h2 class="section__title"> Forum Team</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="team-grid team-grid--forum reveal-group">
+
+          <!-- Card 1: President -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/President.png" alt="Aryan Nagmote" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">President</span>
+              <h3 class="team-card__name">Aryan Nagmote</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/aryan-nagmote-81b910331?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Aryan Nagmote LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Vice President -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/vp.png" alt="Yashaswini Kalambe" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Vice President</span>
+              <h3 class="team-card__name">Yashaswini Kalambe</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/yashaswini-kalambe?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Yashaswini Kalambe LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Secretary -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/Secfatary.png" alt="Tanish Ghormare" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Secretary</span>
+              <h3 class="team-card__name">Tanish Ghormare</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/tanish-ghormare-824a03342?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Tanish Ghormare LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Event Head -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/Event_Head.png" alt="Rupali Chaudhari" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Event Head</span>
+              <h3 class="team-card__name">Rupali Chaudhari</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/rupali-chaudhari-195a02342?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Rupali Chaudhari LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Treasurer -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/treasurer.png" alt="Harsh Supekar" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Treasurer</span>
+              <h3 class="team-card__name">Harsh Supekar</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/harsh-supekar-100b39333?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Harsh Supekar LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6: Technical Head -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/Technical_Head.png" alt="Shravil Karotiya" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Technical Head</span>
+              <h3 class="team-card__name">Shravil Karotiya</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/shravil-karotiya?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Shravil Karotia LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7: Media Head -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/Media_Head.png" alt="Ansh Meshram" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Media Head</span>
+              <h3 class="team-card__name">Ansh Meshram</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/ansh-meshram-712a03342" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Ansh Meshram LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8: Sports Head -->
+          <div class="team-card reveal">
+            <img src="Forum/aligned/Sports_head.png" alt="Ayush Khade" class="team-card__image">
+            <div class="team-card__body">
+              <span class="team-card__role">Sports Head</span>
+              <h3 class="team-card__name">Ayush Khade</h3>
+              <div class="team-card__icons">
+                <a href="https://www.linkedin.com/in/ayush-khade-63b040424?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="team-card__icon-link" aria-label="Ayush Khade LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4. Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div>
+        <h4 class="site-footer__title">Location</h4>
+        <p class="site-footer__text">S.B. Jain Institute of Technology, Management and Research,<br>Yerla Village, Kalmeshwar Road, Nagpur — 441501<br>Maharashtra, India</p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Contact Us</h4>
+        <p class="site-footer__text"><a href="mailto:emergiconacm@sbjit.edu.in">emergiconacm@sbjit.edu.in</a></p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Designed & Developed by</h4>
+        <p class="site-footer__text">Team ACM-SBJITMR</p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      &copy; 2024 ACM Student Chapter — SBJITMR. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- 5. JavaScript -->
+  <script>
+    // Remove Loader
+    window.addEventListener('load', function() {
+      const loader = document.getElementById('loader');
+      if(loader) {
+        loader.style.opacity = '0';
+        setTimeout(function() { loader.style.display = 'none'; }, 500);
+      }
+    });
+
+    // Sticky Navigation & Mobile Menu
+    (function() {
+      const nav = document.getElementById('siteNav');
+      const toggle = document.getElementById('navToggle');
+      const links = document.getElementById('navLinks');
+      
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 20) {
+          nav.classList.add('site-nav--scrolled');
+        } else {
+          nav.classList.remove('site-nav--scrolled');
+        }
+      });
+
+      if (toggle && links) {
+        toggle.addEventListener('click', function() {
+          links.classList.toggle('site-nav__links--open');
+          toggle.classList.toggle('site-nav__toggle--open');
+        });
+      }
+
+      document.querySelectorAll('.site-nav__link').forEach(function(link) {
+        link.addEventListener('click', function() {
+          links.classList.remove('site-nav__links--open');
+          toggle.classList.remove('site-nav__toggle--open');
+        });
+      });
+    })();
+
+    // Scroll Reveal (IntersectionObserver)
+    (function() {
+      var reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(function(el) { el.classList.add('reveal--visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal--visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(function(el) { observer.observe(el); });
+    })();
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

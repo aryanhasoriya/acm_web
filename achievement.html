@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACM-SBJITMR - Achievements</title>
+  <meta name="description" content="Recognizing the outstanding accomplishments of ACM Student Chapter members through innovation, leadership and technical excellence.">
+  <link rel="icon" href="img/ACM_LOGO.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 1. Loading Overlay -->
+  <div class="loader" id="loader">
+    <img src="img/ACM_LOGO.png" alt="ACM Logo" class="loader__logo">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+  </div>
+
+  <!-- 2. Navigation -->
+  <nav class="site-nav" id="siteNav">
+    <a href="index.html" class="site-nav__logo">
+      <img src="img/ACM_LOGO.png" alt="ACM SBJITMR Logo">
+      <span>ACM-SBJITMR</span>
+    </a>
+    <ul class="site-nav__links" id="navLinks">
+      <li><a href="index.html" class="site-nav__link">Home</a></li>
+      <li><a href="index.html#about" class="site-nav__link">About</a></li>
+      <li><a href="event.html" class="site-nav__link">Events</a></li>
+      <li><a href="index.html#team" class="site-nav__link">Team</a></li>
+      <li><a href="forum.html" class="site-nav__link">Forum</a></li>
+      <li><a href="achievement.html" class="site-nav__link site-nav__link--active">Achievement</a></li>
+      <li><a href="mailto:emergiconacm@sbjit.edu.in" class="site-nav__link">Contact</a></li>
+    </ul>
+    <button class="site-nav__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- 3. Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" style="background-image: url('img/campus_panorama.jpg')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Achievements</span>
+          <h1 class="hero__title">Celebrating Excellence</h1>
+          <p class="hero__subtitle">Recognizing the outstanding accomplishments of ACM Student Chapter members through innovation, leadership and technical excellence.</p>
+          <div class="hero__actions">
+            <a href="#overview" class="btn btn--primary">Explore</a>
+            <a href="#gallery" class="btn btn--secondary">View Gallery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Timeline Section -->
+    <section class="section section--alt" id="timeline">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Our Journey</span>
+          <h2 class="section__title">Milestones Timeline</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">2023</span>
+            <h3 class="timeline__title">ACM Student Chapter Founded</h3>
+            <p class="timeline__text">Department of Computer Science and Engineering (DS) officially chartered the ACM SBJITMR Student Chapter with over 60 founding student members.</p>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">2025</span>
+            <h3 class="timeline__title">FDP on  AI and Machine Learning</h3>
+            <p class="timeline__text">Conducted the first ever event under ACM STUDENT CHAPTER SBJITMR which was on AI and Machine Learning</p>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">2026</span>
+            <h3 class="timeline__title">ACM-ICPC Preparation &amp; Contest Participation</h3>
+            <p class="timeline__text">Hosted three preparatory mock tests on the CodeTantra platform featuring competition-style problems to help students practice and prepare before appearing for the final ACM-ICPC contest.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Memories</h2>
+          <span class="section__divider"></span>
+        </div>
+        <div class="achievement-gallery reveal-group">
+          <div class="achievement-gallery__item reveal">
+            <img src="img/pic4.jpg" alt="ACM SBJITMR Classroom Session" class="achievement-gallery__image" loading="lazy">
+          </div>
+          <div class="achievement-gallery__item reveal">
+            <img src="img/pic1.jpg" alt="ACM SBJITMR Auditorium Session" class="achievement-gallery__image" loading="lazy">
+          </div>
+          <div class="achievement-gallery__item reveal">
+            <img src="img/pic2.jpg" alt="ACM SBJITMR Technical Presentation" class="achievement-gallery__image" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recognition Section -->
+    <section class="section section--alt" id="recognition">
+      <div class="container">
+        <div class="recognition-grid reveal-group">
+          <!-- Card 1 -->
+          <div class="recognition-card reveal">
+            <div class="recognition-card__icon"><i class="ri-award-line"></i></div>
+            <h3 class="recognition-card__title">Faculty Recognition</h3>
+            <p class="recognition-card__text">Acknowledging the dedicated faculty mentors whose leadership drives academic research and technical excellence.</p>
+            <a href="#recognition" class="btn btn--secondary btn--sm">Learn More</a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="recognition-card reveal">
+            <div class="recognition-card__icon"><i class="ri-medal-line"></i></div>
+            <h3 class="recognition-card__title">Student Excellence</h3>
+            <p class="recognition-card__text">Celebrating top-performing student contributors who excel in competitive programming, open-source, and leadership.</p>
+            <a href="#recognition" class="btn btn--secondary btn--sm">Learn More</a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="recognition-card reveal">
+            <div class="recognition-card__icon"><i class="ri-team-line"></i></div>
+            <h3 class="recognition-card__title">Community Impact</h3>
+            <p class="recognition-card__text">Honoring outreach projects and technical workshops that empower local school students and aspiring engineers.</p>
+            <a href="#recognition" class="btn btn--secondary btn--sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 4. Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div>
+        <h4 class="site-footer__title">Location</h4>
+        <p class="site-footer__text">S.B. Jain Institute of Technology, Management and Research,<br>Yerla Village, Kalmeshwar Road, Nagpur — 441501<br>Maharashtra, India</p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Contact Us</h4>
+        <p class="site-footer__text"><a href="mailto:emergiconacm@sbjit.edu.in">emergiconacm@sbjit.edu.in</a></p>
+      </div>
+      <div>
+        <h4 class="site-footer__title">Designed & Developed by</h4>
+        <p class="site-footer__text">Team ACM-SBJITMR</p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      &copy; 2024 ACM Student Chapter — SBJITMR. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- 5. JavaScript -->
+  <script>
+    // Remove Loader
+    window.addEventListener('load', function() {
+      const loader = document.getElementById('loader');
+      if(loader) {
+        loader.style.opacity = '0';
+        setTimeout(function() { loader.style.display = 'none'; }, 500);
+      }
+    });
+
+    // Sticky Navigation & Mobile Menu
+    (function() {
+      const nav = document.getElementById('siteNav');
+      const toggle = document.getElementById('navToggle');
+      const links = document.getElementById('navLinks');
+      
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 20) {
+          nav.classList.add('site-nav--scrolled');
+        } else {
+          nav.classList.remove('site-nav--scrolled');
+        }
+      });
+
+      if (toggle && links) {
+        toggle.addEventListener('click', function() {
+          links.classList.toggle('site-nav__links--open');
+          toggle.classList.toggle('site-nav__toggle--open');
+        });
+      }
+
+      document.querySelectorAll('.site-nav__link').forEach(function(link) {
+        link.addEventListener('click', function() {
+          links.classList.remove('site-nav__links--open');
+          toggle.classList.remove('site-nav__toggle--open');
+        });
+      });
+    })();
+
+    // Scroll Reveal (IntersectionObserver)
+    (function() {
+      var reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(function(el) { el.classList.add('reveal--visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal--visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(function(el) { observer.observe(el); });
+    })();
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
