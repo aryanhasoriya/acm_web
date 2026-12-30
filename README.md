@@ -2,13 +2,6 @@
 
 Official website for the **ACM Student Chapter** at **S.B. Jain Institute of Technology, Management and Research (SBJITMR), Nagpur**. Built as a fast, responsive static site showcasing the chapter's leadership, faculty coordinators, student teams, events, forum committee, and milestones.
 
-## Pages
-
-- **`index.html` — Home:** Chapter introduction, message from the HOD, faculty coordinators, switchable ACM Core Team rosters (2024, 2025, 2026), and a photo gallery slideshow.
-- **`event.html` — Events:** Department of Computer Science and Engineering overview, Faculty Development Program (FDP) topics and registration details, and the **ACM-ICPC Mock Tests & Final Contest** series (three preparatory mock tests hosted on CodeTantra with competition-style problems, followed by student participation in the final ACM-ICPC contest).
-- **`forum.html` — Forum Committee:** Aligned portrait cards and LinkedIn links for the student forum team (President, Vice President, Secretary, Event Head, Treasurer, Technical Head, Media Head, and Sports Head).
-- **`achievement.html` — Achievements:** Milestones timeline (2023 chapter founding, 2025 FDP on AI and Machine Learning, 2026 ACM-ICPC preparation and contest participation), **Memories** gallery, and recognition highlights.
-
 ## Project Structure
 
 ```text
